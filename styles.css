@@ -1,0 +1,68 @@
+:root {
+    --bg-main: #F8FAFC;
+    --primary-dark: #0F172A;
+    --color-gold: #D97706;
+    --color-gold-hover: #B45309;
+    --text-muted: #64748B;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--primary-dark);
+}
+
+.font-cinzel {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+}
+
+/* Manejo SPA Formal */
+.vista-seccion {
+    display: none !important;
+}
+.vista-seccion.activa {
+    display: block !important;
+}
+
+.navbar {
+    background-color: rgba(15, 23, 42, 0.98) !important;
+    backdrop-filter: blur(8px);
+}
+.navbar .nav-link {
+    color: #94A3B8 !important;
+}
+.navbar .nav-link.active, .navbar .nav-link:hover {
+    color: #FFFFFF !important;
+}
+
+.hero-premium {
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    color: white;
+    border-radius: 24px;
+    padding: 80px 20px;
+}
+
+.btn-gold {
+    background-color: var(--color-gold);
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: var(--color-gold-hover);
+    color: white;
+}
+
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 16px !important;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important;
+}
+
+.fs-8 { font-size: 0.85rem; }
+.fs-7 { font-size: 0.95rem; }
